@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T10:15:14.573Z",
+  "items": [
+    {
+      "id": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
+      "source": "meituan-tech",
+      "sourceLabel": "美团技术团队",
+      "category": "工程实践",
+      "title": "EMNLP 2026 | 美团技术团队学术论文精选",
+      "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
+      "summary": "2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。",
+      "pdfUrl": null,
+      "discussionUrl": null,
+      "points": null,
+      "date": "2026-12-20T10:15:25.152Z"
+    },
+    {
+      "id": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
+      "source": "meituan-tech",
+      "sourceLabel": "美团技术团队",
+      "category": "工程实践",
+      "title": "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践",
+      "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
+      "summary": "本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。",
+      "pdfUrl": null,
+      "discussionUrl": null,
+      "points": null,
+      "date": "2026-12-20T10:15:25.152Z"
+    },
+    {
+      "id": "https://www.ifanr.com/?p=1702743&utm_source=rss&utm_medium=rss&utm_campaign=",
+      "source": "ifanr",
+      "sourceLabel": "爱范儿",
+      "category": "技术视野",
+      "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+      "url": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+      "summary": "数学进入了一个新纪元。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "pdfUrl": null,
+      "discussionUrl": null,
+      "points": null,
+      "date": "2026-12-20T03:11:08.000Z"
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=86213",
+      "source": "solidot",
+      "sourceLabel": "Solidot",
+      "category": "技术视野",
+      "title": "中国开始允许大学师生合规访问 Google 等网站",
+      "url": "https://www.solidot.org/story?sid=86213",
+      "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90…",
+      "pdfUrl": null,
+      "discussionUrl": null,
+      "points": null,
+      "date": "2026-12-19T17:09:46.000Z"
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=86212",
+      "source": "solidot",
+      "sourceLabel": "Solidot",
+      "category": "技术视野",
+      "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+      "url": "https://www.solidot.org/story?sid=86212",
+      "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini…",
+      "pdfUrl": null,
+      "discussionUrl": null,
+      "points": null,
+      "date": "2026-12-19T17:02:42.000Z"
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=86211",
+      "source": "solidot",
+      "sourceLabel": "Solidot",
+      "category": "技术视野",
+      "title": "YouTube 将电视端视频队列功能设为付费会员专用",
+      "url": "https://www.solidot.org/story?sid=86211",
+      "summary": "YouTube 将电视端视频队列功能设为 Premium 订阅会员专用，虽然该功能在 PC 桌面端已免费提供了 7…",
+      "pdfUrl": null,
+      "discussionUrl": null,
+      "points": null,
+      "date": "2026-12-19T16:48:10.000Z"
+    },
+    {
+      "id": "https://sspai.com/post/121048",
+      "source": "sspai",
+      "sourceLabel": "少数派",
+      "category": "技术视野",
+      "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+      "url": "https://sspai.com/post/121048",
+      "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文",
+      "pdfUrl": null,
+      "discussionUrl": null,
+      "points": null,
+      "date": "2026-12-19T13:00:00.000Z"
+    },
+    {
+      "id": "https://www.solidot.org/story?sid=86210",
+      "source": "solidot",
+      "sourceLabel": "Solidot",
+      "category": "技术视野",
+      "title": "一名女性在冬天会进入类冬眠状态",
+      "url": "https://www.solidot.org/story?sid=86210",
+      "summary": "很多动物会在冬季冬眠，这种适应机制帮助它们在寒冷天气和食物匮乏的环境中生存下来。包括人类在内的灵长类动物通常不会冬眠。阿姆斯特丹大学医学中心 Chun-Xia Yi 副教授领导的团队报告了一个不同寻常的病例：一名女性会在冬季进入某种类冬眠综合征。每逢冬季她会反复出现体温过低和活动量减少。她的体温有时会降至 31…",
+      "pdfUrl": null,
+      "discussionUrl": null,
+      "points": null,
+      "date": "2026-12-19T12:42:47.000Z"
+    }
+  ]
+}
